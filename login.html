@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <title>BOARDTECH/LOGIN</title>
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+       <header><!-- header -->
+            <nav class="header_content navbar bg-light">
+                <div class="container-fluid ps-4"><!-- container -->
+                    <a class="navbar-brand" href="index.html"><img src="image/logo2 .png" alt="logo"></a>
+                    <div class="header_links"><!-- header_links -->
+                        <div class="links" id="links"><!-- links -->
+                            <a href="login.html" class="btn btn-outline-primary">Login</a>
+                            <a href="register.html" class="btn btn-outline-success">Register</a>
+                        </div><!-- /links -->
+                        <div id="user_info"><!-- user_info -->
+                            <span id="user">hello,vcvcvc</span>
+                            <a class="mx-4" href=""><i class="fa-solid fa-cart-shopping"></i> 0</a>
+                            <a href="" id="logout" class="btn btn-outline-danger">Logout</a>
+                        </div><!-- /user_info -->
+                    </div><!-- /header_links -->
+                </div><!-- /container -->
+            </nav>
+        </header><!-- /header -->
+        
+        <div class="form container shadow rounded-4 bg-light">
+            <form class="row g-3">
+                <div class="col-12">
+                    <label for="inputemail" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="inputemail" placeholder="Enter email">
+                </div>
+                <div class="col-12">
+                    <label for="inputpassword" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="inputpassword" placeholder="Enter password">
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                    <label class="form-check-label" for="flexCheckDefault">
+                        Remember Me
+                    </label>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary" id="login">Login</button>
+                </div>
+                <div class="col-12">
+                    <p>Don't have an account? <a class="text-decoration-none" href="register.html">Register</a></p>
+                </div>
+            </form>
+        </div>
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/login.js"></script>
+    </body>
+</html>

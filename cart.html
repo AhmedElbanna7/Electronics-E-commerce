@@ -1,0 +1,58 @@
+<html>
+    <head>
+        <title>BOARDTECH/CART</title>
+        <link rel="stylesheet" href="css/all.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header><!-- header -->
+            <nav class="header_content navbar bg-light">
+                <div class="container-fluid ps-4"><!-- container -->
+                    <a class="navbar-brand" href="index.html"><img src="image/logo2 .png" alt="logo"></a>
+                    <div class="header_links"><!-- header_links -->
+                        <div class="links" id="links"><!-- links -->
+                            <a href="login.html" class="btn btn-outline-primary">Login</a>
+                            <a href="register.html" class="btn btn-outline-success">Register</a>
+                        </div><!-- /links -->
+                        <ul id="user_info" class="align-items-center mt-2"><!-- user_info -->
+                            <li><span id="user"></span></li>
+                            <li>
+                                <span id="cart_logo" class="mx-4" href=""><i class="fa-solid fa-cart-shopping"></i><span id="badge"> 0</span></span>
+                                <div id="cart" class="rounded bg-light">
+                                    <div></div>
+                                    <div class="link py-2 text-center mt-2 ">
+                                        <a id="cart_link" class="text-decoration-none" href="cart.html">View All Products</a>
+                                    </div> 
+                                </div>
+                            </li>
+                            <li><a href="" id="logout" class="btn btn-outline-danger">Logout</a></li>
+                        </ul><!-- /user_info -->
+                    </div><!-- /header_links -->
+                </div><!-- /container -->
+            </nav>
+        </header><!-- /header -->
+
+        <div class="products_container container mx-auto">
+            <div id="products" class="row"></div>
+            <div class="total_price mx-auto text-center">
+                <p class="text-capitalize mt-4">total price: $<span></span></p>
+            </div>
+        </div>
+        <hr>
+        <div class="favorite_container container mx-auto py-3">           
+            <div class="title text-center text-capitalize fs-2 fw-bold mb-2">
+                favorite items
+                <div class="hr mx-auto"></div>
+            </div>
+            <div id="favorite_product" class="d-flex overflow-hidden">
+                
+            </div>
+        </div>
+
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/cart.js"></script>
+        <script src="js/user.js"></script>
+    </body>
+</html>
